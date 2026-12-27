@@ -1,0 +1,10 @@
+[
+ {"questions":["What is the CodeAlpha AI internship?","Tell me about this internship"],"answer":"It is an internship with hands-on projects in AI model development, machine learning workflows and real-time data processing."},
+ {"questions":["How many tasks do I need to complete?","Is one task enough?","Minimum tasks for certificate"],"answer":"Complete at least 2 or 3 of the 4 tasks. Submitting only one task counts as incomplete and no certificate is issued."},
+ {"questions":["What are the AI tasks?","List of projects"],"answer":"1. Language Translation Tool\n2. Chatbot for FAQs\n3. Music Generation with AI\n4. Object Detection and Tracking"},
+ {"questions":["What perks do interns get?","What are the benefits?"],"answer":"Offer letter, QR-verified completion certificate, unique ID certificate, performance-based recommendation letter, placement support and resume building support."},
+ {"questions":["How should I name my GitHub repository?","Where do I upload source code?"],"answer":"Upload your complete source code to GitHub in a repository named CodeAlpha_ProjectName."},
+ {"questions":["Do I need to post on LinkedIn?","Is a video required?"],"answer":"Yes. Share your internship status tagging @CodeAlpha, and post a video explaining your project with the GitHub link."},
+ {"questions":["How do I submit my task?","Where is the submission form?"],"answer":"Submit through the Submission Form shared in your WhatsApp group."},
+ {"questions":["How can I contact CodeAlpha?","What is the email or WhatsApp number?"],"answer":"Email services@codealpha.tech or WhatsApp +91 9336576683. Website: www.codealpha.tech"}
+]
